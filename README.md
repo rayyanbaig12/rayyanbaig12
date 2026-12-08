@@ -1,16 +1,18 @@
-## Hi there 👋
+# Hi, I'm Rayyan Baig 👋
+### Systems & AI/ML Engineer | Competitive Programmer | Karachi, Pakistan
 
-<!--
-**rayyanbaig12/rayyanbaig12** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Experienced in constructing production-ready, multi-tenant enterprise SaaS platforms. Specialized in migrating horizontal architectures into vertically-scaled, low-latency microservices.
 
-Here are some ideas to get you started:
+- 🧠 *LeetCode Global Rank:* Top 56 (Live Contest Competitor)
+- 🛠️ *Core Stack:* Python (FastAPI), Node.js (TypeScript), JavaScript, MySQL, PostgreSQL
+- ☁️ *DevOps Infrastructure:* Docker Container Isolation, Redis Micro-Queues, 3-2-1 Cross-Region Redundancy Pipelines
+- ✉️ *Live Portfolio:* portfolio.solutionir.com
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠️ Polyglot Architecture & Tooling
+- *Backend Core:* Node.js (Base Monolith) | FastAPI & Python (Clinical Data & ML Inference)
+- *Data & Caching Layers:* MySQL (Relational Ledger), PostgreSQL, Redis Queue Engine
+- *Infrastructure & Monitoring:* Linux (Ubuntu), Docker, Nginx, GitHub Actions (CI/CD)
+
+## 📊 Core Engineering Focus This Week
+- Optimizing Product Affinity Engines via Apriori / FP-Growth transactional mining rules.
+- Scaling distributed tracing mechanisms and background asynchronous worker pools.
