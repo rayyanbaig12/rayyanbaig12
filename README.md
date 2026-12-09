@@ -3,7 +3,7 @@
 
 Experienced in constructing production-ready, multi-tenant enterprise SaaS platforms. Specialized in migrating horizontal architectures into vertically-scaled, low-latency microservices.
 
-- 🧠 *LeetCode Global Rank:* Top 56 (Live Contest Competitor)
+- 🧠 *LeetCode Global Rank:* Top 5 (Live Contest Competitor)
 - 🛠️ *Core Stack:* Python (FastAPI), Node.js (TypeScript), JavaScript, MySQL, PostgreSQL
 - ☁️ *DevOps Infrastructure:* Docker Container Isolation, Redis Micro-Queues, 3-2-1 Cross-Region Redundancy Pipelines
 - ✉️ *Live Portfolio:* portfolio.solutionir.com
